@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/https://karthik2300033444.github.io/Project-s104/static/css/main.f855e6bc.css",
+    "main.js": "/https://karthik2300033444.github.io/Project-s104/static/js/main.865b5fa8.js",
+    "static/js/453.6d7e06ca.chunk.js": "/https://karthik2300033444.github.io/Project-s104/static/js/453.6d7e06ca.chunk.js",
+    "static/media/logo.svg": "/https://karthik2300033444.github.io/Project-s104/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/https://karthik2300033444.github.io/Project-s104/index.html",
+    "main.f855e6bc.css.map": "/https://karthik2300033444.github.io/Project-s104/static/css/main.f855e6bc.css.map",
+    "main.865b5fa8.js.map": "/https://karthik2300033444.github.io/Project-s104/static/js/main.865b5fa8.js.map",
+    "453.6d7e06ca.chunk.js.map": "/https://karthik2300033444.github.io/Project-s104/static/js/453.6d7e06ca.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.865b5fa8.js"
+  ]
+}
